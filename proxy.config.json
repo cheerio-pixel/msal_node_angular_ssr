@@ -1,0 +1,8 @@
+{
+  "/api": {
+    "target": "https://real-api",
+    "secure": true,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}
